@@ -69,27 +69,27 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Manufacturable PDKs
 
-* [sky130](https://github.com/google/skywater-pdk) ⭐ 3,820 | 🐛 203 | 🌐 Python | 📅 2026-07-21
+* [sky130](https://github.com/google/skywater-pdk) ⭐ 3,821 | 🐛 204 | 🌐 Python | 📅 2026-12-01
   * Skywater 130nm CMOS PDK
-* [sg13g2](https://github.com/IHP-GmbH/IHP-Open-PDK) ⭐ 920 | 🐛 386 | 🌐 Python | 📅 2026-11-30
+* [sg13g2](https://github.com/IHP-GmbH/IHP-Open-PDK) ⭐ 921 | 🐛 386 | 🌐 Python | 📅 2026-11-30
   * IHP 130nm BiCMOS PDK
 * [gf180](https://github.com/google/gf180mcu-pdk) ⚠️ Archived
   * GlobalFoundries 180nm CMOS PDK
 
 ## Virtual PDKs
 
-* [freepdk45](https://github.com/siliconcompiler/siliconcompiler/tree/main/third_party/pdks/virtual/freepdk45) ⭐ 1,248 | 🐛 36 | 🌐 Python | 📅 2026-12-01
+* [freepdk45](https://github.com/siliconcompiler/siliconcompiler/tree/main/third_party/pdks/virtual/freepdk45) ⭐ 1,248 | 🐛 35 | 🌐 Python | 📅 2026-12-02
   * Predictive 45nm PDK
-* [asap7](https://github.com/The-OpenROAD-Project/asap7) ⭐ 391 | 🐛 31 | 📅 2025-03-12
+* [asap7](https://github.com/The-OpenROAD-Project/asap7) ⭐ 394 | 🐛 31 | 📅 2025-03-12
   * Predictive 7nm PDK
-* [probe3.0](https://github.com/ABKGroup/PROBE3.0) ⭐ 63 | 🐛 7 | 🌐 Perl | 📅 2024-04-08
+* [probe3.0](https://github.com/ABKGroup/PROBE3.0) ⭐ 63 | 🐛 8 | 🌐 Perl | 📅 2024-04-08
   * Process/design DTCO path finding technology
 
 # AI
 
 * [AnalogCoder](https://github.com/laiyao1/AnalogCoder) ⭐ 215 | 🐛 0 | 🌐 Python | 📅 2026-09-12
 * [Masala-CHAI](https://github.com/jitendra-bhandari/Masala-CHAI) ⭐ 132 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-10-26
-* [hagent](https://github.com/masc-ucsc/hagent) ⭐ 38 | 🐛 11 | 🌐 Python | 📅 2026-11-25
+* [hagent](https://github.com/masc-ucsc/hagent) ⭐ 38 | 🐛 11 | 🌐 Python | 📅 2026-12-02
 * Analog Circuit Design via Training-Free Code Generation
 * hardware agent
 * Large-Scale SPICE Netlist Dataset for Analog Circuits
@@ -98,25 +98,25 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Build Systems
 
-* [chipyard](https://github.com/ucb-bar/chipyard) ⭐ 2,474 | 🐛 207 | 🌐 Scala | 📅 2026-11-30
+* [chipyard](https://github.com/ucb-bar/chipyard) ⭐ 2,476 | 🐛 207 | 🌐 Scala | 📅 2026-11-30
   * Agile RISC-V SoC Design Framework.
-* [fusesoc](https://github.com/olofk/fusesoc) ⭐ 1,491 | 🐛 116 | 🌐 Python | 📅 2026-11-27
+* [fusesoc](https://github.com/olofk/fusesoc) ⭐ 1,492 | 🐛 116 | 🌐 Python | 📅 2026-11-27
   * Package manager and build abstraction tool for FPGA/ASIC development.
-* [siliconcompiler](https://github.com/siliconcompiler/siliconcompiler) ⭐ 1,248 | 🐛 36 | 🌐 Python | 📅 2026-12-01
+* [siliconcompiler](https://github.com/siliconcompiler/siliconcompiler) ⭐ 1,248 | 🐛 35 | 🌐 Python | 📅 2026-12-02
   * Python based build system and package manager for hardware.
-* [edalize](https://github.com/olofk/edalize) ⭐ 808 | 🐛 180 | 🌐 Python | 📅 2026-11-26
+* [edalize](https://github.com/olofk/edalize) ⭐ 808 | 🐛 179 | 🌐 Python | 📅 2026-11-26
   * Abstraction library for interfacing EDA tools.
 * [bender](https://github.com/pulp-platform/bender) ⭐ 408 | 🐛 54 | 🌐 Rust | 📅 2026-11-26
   * Dependency management tool for hardware projects.
-* [hammer](https://github.com/ucb-bar/hammer) ⭐ 330 | 🐛 227 | 🌐 Python | 📅 2026-11-18
+* [hammer](https://github.com/ucb-bar/hammer) ⭐ 329 | 🐛 227 | 🌐 Python | 📅 2026-11-18
   * Agile physical design component part of UC Berkeley Chipyard framework.
 * [mflowgen](https://github.com/mflowgen/mflowgen) ⭐ 301 | 🐛 12 | 🌐 Python | 📅 2026-06-18
   * Build-system generator for ASIC and FPGA design-space exploration.
-* [bazelhdl](https://github.com/hdl/bazel_rules_hdl) ⭐ 171 | 🐛 81 | 🌐 Starlark | 📅 2026-10-09
+* [bazelhdl](https://github.com/hdl/bazel_rules_hdl) ⭐ 173 | 🐛 81 | 🌐 Starlark | 📅 2026-10-09
   * Bazel based hdl build system
 * [orbit](https://github.com/chaseruskin/orbit) ⭐ 71 | 🐛 13 | 🌐 Rust | 📅 2026-07-29
   * Package manager and build tool for HDLs
-* [SoCMake](https://github.com/HEP-SoC/SoCMake) ⭐ 52 | 🐛 19 | 🌐 CMake | 📅 2026-11-30
+* [SoCMake](https://github.com/HEP-SoC/SoCMake) ⭐ 52 | 🐛 18 | 🌐 CMake | 📅 2026-12-01
   * Hardware and software build system and package manager based on CMake
 * [cocoon](https://github.com/pku-dasys/cocoon) ⭐ 44 | 🐛 0 | 🌐 Python | 📅 2023-07-20
   * Infrastructure for integrated EDA
@@ -129,29 +129,29 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Circuit Compilers
 
-* [halide](https://github.com/halide/Halide) ⭐ 6,645 | 🐛 819 | 🌐 C++ | 📅 2026-11-30
+* [halide](https://github.com/halide/Halide) ⭐ 6,647 | 🐛 821 | 🌐 C++ | 📅 2026-12-01
   * Language for fast, portable data-parallel computation
-* [yosys](https://github.com/YosysHQ/yosys) ⭐ 4,937 | 🐛 601 | 🌐 C++ | 📅 2026-12-01
+* [yosys](https://github.com/YosysHQ/yosys) ⭐ 4,940 | 🐛 599 | 🌐 C++ | 📅 2026-12-02
   * Yosys Open SYnthesis Suite
-* [chisel](https://github.com/chipsalliance/chisel3) ⭐ 4,847 | 🐛 513 | 🌐 Scala | 📅 2026-12-01
+* [chisel](https://github.com/chipsalliance/chisel3) ⭐ 4,848 | 🐛 515 | 🌐 Scala | 📅 2026-12-02
   * Scala based hardware description language
-* [circt](https://github.com/llvm/circt) ⭐ 2,282 | 🐛 1,262 | 🌐 C++ | 📅 2026-12-01
+* [circt](https://github.com/llvm/circt) ⭐ 2,283 | 🐛 1,249 | 🌐 C++ | 📅 2026-12-02
   * Circuit IR Compilers and Tools
 * [amaranth](https://github.com/amaranth-lang/amaranth) ⭐ 2,138 | 🐛 132 | 🌐 Python | 📅 2026-09-18
   * Python based hardware design framework
 * [spinalhdl](https://github.com/SpinalHDL/SpinalHDL) ⭐ 2,066 | 🐛 206 | 🌐 Scala | 📅 2026-11-27
   * Scala based HDL
-* [xls](https://github.com/google/xls) ⭐ 1,996 | 🐛 1,032 | 🌐 C++ | 📅 2026-12-01
+* [xls](https://github.com/google/xls) ⭐ 1,996 | 🐛 1,035 | 🌐 C++ | 📅 2026-12-02
   * Google framework for hardware synthesis
 * [verible](https://github.com/chipsalliance/verible) ⭐ 1,982 | 🐛 620 | 🌐 C++ | 📅 2026-11-30
   * SystemVerilog developer tools, including a parser, style-linter, and formatter
-* [skidl](https://github.com/devbisme/skidl) ⭐ 1,736 | 🐛 50 | 🌐 Python | 📅 2026-11-09
+* [skidl](https://github.com/devbisme/skidl) ⭐ 1,740 | 🐛 50 | 🌐 Python | 📅 2026-11-09
   * SKiDL is a module that extends Python with the ability to design electronic circuits
-* [clash](https://github.com/clash-lang/clash-compiler) ⭐ 1,636 | 🐛 416 | 🌐 Haskell | 📅 2026-11-30
+* [clash](https://github.com/clash-lang/clash-compiler) ⭐ 1,636 | 🐛 417 | 🌐 Haskell | 📅 2026-12-02
   * Haskell to VHDL/Verilog/SystemVerilog compiler
-* [silice](https://github.com/sylefeb/Silice) ⭐ 1,431 | 🐛 70 | 🌐 C++ | 📅 2026-11-30
+* [silice](https://github.com/sylefeb/Silice) ⭐ 1,433 | 🐛 70 | 🌐 C++ | 📅 2026-12-01
   * Language that simplifies prototyping and writing algorithms on FPGA architectures
-* [abc](https://github.com/berkeley-abc/abc) ⭐ 1,267 | 🐛 236 | 🌐 C | 📅 2026-11-29
+* [abc](https://github.com/berkeley-abc/abc) ⭐ 1,268 | 🐛 236 | 🌐 C | 📅 2026-11-29
   * System for sequential logic synthesis and formal verification
 * [slang](https://github.com/MikePopoloski/slang) ⭐ 1,194 | 🐛 15 | 🌐 C++ | 📅 2026-11-29
   * Library for lexing, parsing, type checking, and elaborating SystemVerilog code
@@ -159,29 +159,29 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Compiler, simulator, and tools for the Bluespec Hardware Description Language
 * [myhdl](https://github.com/myhdl/myhdl) ⭐ 1,131 | 🐛 132 | 🌐 Python | 📅 2026-09-14
   * Python based hardware description and verification language
-* [finn](https://github.com/Xilinx/finn) ⭐ 1,102 | 🐛 25 | 🌐 Python | 📅 2026-12-01
+* [finn](https://github.com/Xilinx/finn) ⭐ 1,102 | 🐛 27 | 🌐 Python | 📅 2026-12-02
   * Dataflow compiler for QNN inference
-* [veryl](https://github.com/veryl-lang/veryl) ⭐ 1,069 | 🐛 143 | 🌐 Rust | 📅 2026-12-01
+* [veryl](https://github.com/veryl-lang/veryl) ⭐ 1,071 | 🐛 142 | 🌐 Rust | 📅 2026-12-02
   * Modern Hardware Description Language based on Rust/SV
 * [pyverilog](https://github.com/PyHDI/Pyverilog) ⭐ 803 | 🐛 82 | 🌐 Python | 📅 2024-06-15
   * Python design toolkit for Verilog HDL
 * [sv2v](https://github.com/zachjs/sv2v) ⭐ 765 | 🐛 46 | 🌐 Haskell | 📅 2026-08-18
   * SystemVerilog to Verilog conversion
-* [pipelinec](https://github.com/JulianKemmerer/PipelineC) ⭐ 754 | 🐛 57 | 🌐 Python | 📅 2026-11-30
+* [pipelinec](https://github.com/JulianKemmerer/PipelineC) ⭐ 754 | 🐛 58 | 🌐 Python | 📅 2026-12-01
   * C-like hardware description language (HDL) with automatic pipelining
 * [firrtl](https://github.com/chipsalliance/firrtl) ⚠️ Archived
   * Intermediate Representation for RTL
 * [systemc](https://github.com/accellera-official/systemc) ⭐ 698 | 🐛 53 | 🌐 C++ | 📅 2026-11-17
   * SystemC system design and verification language that spans hardware and software
-* [scip](https://github.com/scipopt/scip) ⭐ 684 | 🐛 95 | 🌐 C | 📅 2026-11-30
+* [scip](https://github.com/scipopt/scip) ⭐ 685 | 🐛 94 | 🌐 C | 📅 2026-12-02
   * Solving Constraint Integer Problems
-* [calyx](https://github.com/cucapra/calyx) ⭐ 619 | 🐛 175 | 🌐 Rust | 📅 2026-11-17
+* [calyx](https://github.com/cucapra/calyx) ⭐ 619 | 🐛 176 | 🌐 Rust | 📅 2026-12-01
   * Intermediate language and compilers that generate custom hardware accelerators
-* [aihwkit](https://github.com/IBM/aihwkit) ⭐ 534 | 🐛 14 | 🌐 Jupyter Notebook | 📅 2026-11-25
+* [aihwkit](https://github.com/IBM/aihwkit) ⭐ 535 | 🐛 14 | 🌐 Jupyter Notebook | 📅 2026-11-25
   * IBM Analog Hardware Acceleration Kit
 * [rohd](https://github.com/intel/rohd) ⭐ 499 | 🐛 66 | 🌐 Dart | 📅 2026-11-30
   * Dart based framework for describing and verifying hardware
-* [surelog](https://github.com/chipsalliance/Surelog) ⭐ 483 | 🐛 47 | 🌐 C++ | 📅 2026-11-30
+* [surelog](https://github.com/chipsalliance/Surelog) ⭐ 484 | 🐛 47 | 🌐 C++ | 📅 2026-12-02
   * SystemVerilog IEEE 2017 Pre-processor, Parser, Elaborator, UHDM Compiler
 * [sv-parser](https://github.com/dalance/sv-parser) ⭐ 482 | 🐛 41 | 🌐 Rust | 📅 2026-06-10
   * SystemVerilog IEEE 1800-2017 parser library
@@ -191,7 +191,7 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Intermediate representation for digital circuit descriptions
 * [ghdl-yosys-plugin](https://github.com/ghdl/ghdl-yosys-plugin) ⭐ 372 | 🐛 36 | 🌐 VHDL | 📅 2026-11-28
   * VHDL synthesis (based on ghdl)
-* [panda-bambu](https://github.com/ferrandi/PandA-bambu) ⭐ 365 | 🐛 43 | 🌐 C++ | 📅 2026-11-30
+* [panda-bambu](https://github.com/ferrandi/PandA-bambu) ⭐ 365 | 🐛 44 | 🌐 C++ | 📅 2026-12-02
   * High level synthesis (HLS) C/C++ framework
 * [hdlconvertor](https://github.com/Nic30/hdlConvertor) ⭐ 337 | 🐛 32 | 🌐 C++ | 📅 2025-06-30
   * Verilog/VHDL parser preprocessor and code generator for C++/Python based on ANTL4
@@ -199,31 +199,31 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Mixed-Paradigm Hardware Construction Framework
 * [hastlayer](https://github.com/Lombiq/Hastlayer-SDK) ⭐ 323 | 🐛 37 | 🌐 VHDL | 📅 2026-10-31
   * VHDL generator from .NET languages (C#, F#, and others) and FPGA framework for .NET hardware acceleration
-* [systemc-compiler](https://github.com/intel/systemc-compiler) ⭐ 322 | 🐛 3 | 🌐 C++ | 📅 2026-11-10
+* [systemc-compiler](https://github.com/intel/systemc-compiler) ⭐ 323 | 🐛 3 | 🌐 C++ | 📅 2026-11-10
   * Translates synthesizable SystemC to synthesizable Verilog
-* [mockturtle](https://github.com/lsils/mockturtle) ⭐ 318 | 🐛 15 | 🌐 C++ | 📅 2026-11-06
+* [mockturtle](https://github.com/lsils/mockturtle) ⭐ 318 | 🐛 14 | 🌐 C++ | 📅 2026-12-01
   * C++ logic network library
 * [pyrtl](https://github.com/UCSBarchlab/PyRTL) ⭐ 308 | 🐛 23 | 🌐 Python | 📅 2026-11-04
   * Python integrated design and simulation framework
 * [matchlib](https://github.com/NVlabs/matchlib) ⭐ 304 | 🐛 1 | 🌐 C++ | 📅 2026-09-02
   * Synthesizable SystemC/C++ library of commonly-used hardware functions
-* [uhdm](https://github.com/chipsalliance/UHDM) ⭐ 271 | 🐛 14 | 🌐 C++ | 📅 2026-11-30
+* [uhdm](https://github.com/chipsalliance/UHDM) ⭐ 271 | 🐛 14 | 🌐 C++ | 📅 2026-12-01
   * Universal object model for IEEE SystemVerilog designs
 * [magma](https://github.com/phanrahan/magma/) ⭐ 265 | 🐛 195 | 🌐 Python | 📅 2024-10-19
   * Python based hardware design language
-* [livehd](https://github.com/masc-ucsc/livehd) ⭐ 260 | 🐛 2 | 🌐 C++ | 📅 2026-12-01
+* [livehd](https://github.com/masc-ucsc/livehd) ⭐ 260 | 🐛 5 | 🌐 C++ | 📅 2026-12-02
   * Infrastructure for live interactive synthesis and simulation
 * [synlig](https://github.com/chipsalliance/synlig) ⭐ 237 | 🐛 87 | 🌐 Verilog | 📅 2025-03-10
   * SystemVerilog support for Yosys
 * [lstools](https://github.com/lsils/lstools-showcase) ⭐ 214 | 🐛 1 | 🌐 CSS | 📅 2024-04-05
   * Showcase examples for EPFL logic synthesis libraries
-* [fault](https://github.com/AUCOHL/Fault) ⭐ 213 | 🐛 17 | 🌐 Swift | 📅 2025-08-30
+* [fault](https://github.com/AUCOHL/Fault) ⭐ 213 | 🐛 18 | 🌐 Swift | 📅 2025-08-30
   * Design-for-testing (DFT) Solution
 * [tce](https://github.com/cpc/tce) ⭐ 201 | 🐛 29 | 🌐 C | 📅 2026-10-28
   * Application-specific instruction-set processor (ASIP) toolset
 * [kami](https://github.com/mit-plv/kami) ⭐ 176 | 🐛 6 | 🌐 Rocq Prover | 📅 2026-09-17
   * Platform for High-Level Parametric Hardware Specification and Verification
-* [naja](https://github.com/xtofalex/naja) ⭐ 172 | 🐛 6 | 🌐 Verilog | 📅 2026-11-30
+* [naja](https://github.com/xtofalex/naja) ⭐ 172 | 🐛 6 | 🌐 Verilog | 📅 2026-12-02
   * Structural Netlist API for EDA post synthesis flow development
 * [pygears](https://github.com/bogdanvuk/pygears) ⭐ 146 | 🐛 10 | 🌐 Python | 📅 2023-06-26
   * Python based hardware design framework
@@ -251,7 +251,7 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Convert Haskell source code to Coq source code
 * [sodaopt](https://github.com/pnnl/soda-opt) ⭐ 64 | 🐛 2 | 🌐 C++ | 📅 2026-11-02
   * Optimizer leveraging mlir to extract, optimize, translate HLSinto LLVM IR
-* [gamora](https://github.com/Yu-Utah/Gamora) ⭐ 58 | 🐛 4 | 🌐 C | 📅 2025-01-08
+* [gamora](https://github.com/Yu-Utah/Gamora) ⭐ 59 | 🐛 4 | 🌐 C | 📅 2025-01-08
   * Graph Learning based Symbolic Reasoning for Large-Scale Boolean Networks
 * [pysysc](https://github.com/accellera-official/PySysC) ⭐ 56 | 🐛 6 | 🌐 Python | 📅 2023-12-26
   * Python package to make SystemC usable from Python
@@ -259,7 +259,7 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Kotlin based hardware description language
 * [gamma](https://github.com/maestro-project/gamma) ⭐ 45 | 🐛 6 | 🌐 Python | 📅 2024-06-30
   * Optimizes mapping of DNN models on DNN Accelerators
-* [matchclib\_connections](https://github.com/hlslibs/matchlib_connections) ⭐ 43 | 🐛 2 | 🌐 C++ | 📅 2026-10-13
+* [matchclib\_connections](https://github.com/hlslibs/matchlib_connections) ⭐ 43 | 🐛 2 | 🌐 C++ | 📅 2026-12-01
   * Synthesizable SystemC library implementing latency-insensitive channels
 * [vlsir](https://github.com/Vlsir/Vlsir) ⭐ 40 | 🐛 30 | 🌐 TypeScript | 📅 2026-02-15
   * Interchange formats for chip design
@@ -272,9 +272,9 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## FPGA Compilers
 
-* [nextpnr](https://github.com/YosysHQ/nextpnr) ⭐ 1,812 | 🐛 180 | 🌐 C++ | 📅 2026-11-30
+* [nextpnr](https://github.com/YosysHQ/nextpnr) ⭐ 1,814 | 🐛 184 | 🌐 C++ | 📅 2026-12-02
   * FPGA place and route tool
-* [vtr](https://github.com/verilog-to-routing/vtr-verilog-to-routing) ⭐ 1,286 | 🐛 146 | 🌐 C++ | 📅 2026-11-30
+* [vtr](https://github.com/verilog-to-routing/vtr-verilog-to-routing) ⭐ 1,286 | 🐛 144 | 🌐 C++ | 📅 2026-12-02
   * FPGA place and route tool
 * [flowtune](https://github.com/Yu-Utah/FlowTune) ⭐ 186 | 🐛 1 | 🌐 C | 📅 2022-11-12
   * FPGA synehsis and PNR optimizer
@@ -285,21 +285,21 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Layout Compilers
 
-* [openroad](https://github.com/The-OpenROAD-Project/OpenROAD) ⭐ 3,340 | 🐛 289 | 🌐 Verilog | 📅 2026-12-01
+* [openroad](https://github.com/The-OpenROAD-Project/OpenROAD) ⭐ 3,344 | 🐛 293 | 🌐 Verilog | 📅 2026-12-02
   * Complete RTL2GDS platform
-* [klayout](https://github.com/KLayout/klayout) ⭐ 1,281 | 🐛 220 | 🌐 C++ | 📅 2026-11-30
+* [klayout](https://github.com/KLayout/klayout) ⭐ 1,281 | 🐛 221 | 🌐 C++ | 📅 2026-11-30
   * Layout viewer
-* [gdsfactory](https://github.com/gdsfactory/gdsfactory) ⭐ 1,115 | 🐛 70 | 🌐 Python | 📅 2026-11-20
+* [gdsfactory](https://github.com/gdsfactory/gdsfactory) ⭐ 1,117 | 🐛 84 | 🌐 Python | 📅 2026-12-01
   * Platform for chip design and layout
-* [dreamplace](https://github.com/limbo018/DREAMPlace) ⭐ 1,077 | 🐛 97 | 🌐 C++ | 📅 2026-11-10
+* [dreamplace](https://github.com/limbo018/DREAMPlace) ⭐ 1,076 | 🐛 97 | 🌐 C++ | 📅 2026-11-10
   * Deep learning toolkit-enabled VLSI placement
-* [magic](https://github.com/RTimothyEdwards/magic) ⭐ 737 | 🐛 194 | 🌐 C | 📅 2026-11-27
+* [magic](https://github.com/RTimothyEdwards/magic) ⭐ 737 | 🐛 198 | 🌐 C | 📅 2026-11-27
   * Magic VLSI layout tool
 * [ieda](https://github.com/OSCC-Project/iEDA) ⭐ 565 | 🐛 9 | 🌐 C++ | 📅 2026-07-09
   * RTL2GDS infrastructure
 * [gdstk](https://github.com/heitzmann/gdstk) ⚠️ Archived
   * C++/Python library for creation and manipulation of GDSII and OASIS files.
-* [align](https://github.com/ALIGN-analoglayout/ALIGN-public) ⭐ 410 | 🐛 6 | 🌐 Python | 📅 2026-09-15
+* [align](https://github.com/ALIGN-analoglayout/ALIGN-public) ⭐ 412 | 🐛 6 | 🌐 Python | 📅 2026-09-15
   * Automatic layout generator for analog circuits
 * [gdspy](https://github.com/heitzmann/gdspy) ⚠️ Archived
   * Python module for creating GDSII stream files, usually CAD layouts.
@@ -330,9 +330,9 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 * [verilog-eval](https://github.com/NVlabs/verilog-eval) ⭐ 498 | 🐛 27 | 🌐 SystemVerilog | 📅 2025-07-14
   * Verilog evaluation benchmark for large language model
-* [sv-tests](https://github.com/chipsalliance/sv-tests) ⭐ 409 | 🐛 92 | 🌐 SystemVerilog | 📅 2026-12-01
+* [sv-tests](https://github.com/chipsalliance/sv-tests) ⭐ 409 | 🐛 93 | 🌐 SystemVerilog | 📅 2026-12-02
   * SystemVerilog compliance test suite
-* [epfl-benchmarks](https://github.com/lsils/benchmarks) ⭐ 277 | 🐛 69 | 🌐 Verilog | 📅 2026-08-13
+* [epfl-benchmarks](https://github.com/lsils/benchmarks) ⭐ 278 | 🐛 71 | 🌐 Verilog | 📅 2026-08-13
   * Combinational Benchmark Suite for logic synthesis
 * [bringup-bench](https://github.com/toddmaustin/bringup-bench) ⭐ 227 | 🐛 2 | 🌐 C | 📅 2026-06-05
   * Collection of minimal programs useful for system bringup
@@ -351,17 +351,17 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Board Design
 
-* [freecad](https://github.com/FreeCAD/FreeCAD) ⭐ 35,918 | 🐛 4,100 | 🌐 C++ | 📅 2026-12-01
+* [freecad](https://github.com/FreeCAD/FreeCAD) ⭐ 35,972 | 🐛 4,110 | 🌐 C++ | 📅 2026-12-02
   * 3D parametric CAD system
-* [kicad](https://github.com/KiCad/kicad-source-mirror) ⭐ 3,199 | 🐛 0 | 🌐 C++ | 📅 2026-12-01
+* [kicad](https://github.com/KiCad/kicad-source-mirror) ⭐ 3,205 | 🐛 0 | 🌐 C++ | 📅 2026-12-02
   * Board design framework
-* [librepcb](https://github.com/LibrePCB/LibrePCB) ⭐ 3,067 | 🐛 226 | 🌐 C++ | 📅 2026-11-30
+* [librepcb](https://github.com/LibrePCB/LibrePCB) ⭐ 3,069 | 🐛 226 | 🌐 C++ | 📅 2026-12-02
   * Board design framework
-* [freerouting](https://github.com/freerouting/freerouting) ⭐ 2,292 | 🐛 37 | 🌐 Java | 📅 2026-11-25
+* [freerouting](https://github.com/freerouting/freerouting) ⭐ 2,307 | 🐛 37 | 🌐 Java | 📅 2026-12-01
   * PCB auto-router
-* [kikit](https://github.com/yaqwsx/KiKit) ⭐ 2,078 | 🐛 104 | 🌐 Python | 📅 2026-11-08
+* [kikit](https://github.com/yaqwsx/KiKit) ⭐ 2,081 | 🐛 104 | 🌐 Python | 📅 2026-11-08
   * Automation tools for kicad
-* [kicanvas](https://github.com/theacodes/kicanvas) ⭐ 1,181 | 🐛 61 | 🌐 TypeScript | 📅 2026-04-28
+* [kicanvas](https://github.com/theacodes/kicanvas) ⭐ 1,182 | 🐛 61 | 🌐 TypeScript | 📅 2026-04-28
   * KiCAD web viewer
 * [cuflow](https://github.com/jamesbowman/cuflow) ⭐ 309 | 🐛 7 | 🌐 Python | 📅 2026-11-22
   * Experimental procedural PCB layout program
@@ -380,7 +380,7 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Digital Design
 
-* [digital](https://github.com/hneemann/Digital) ⭐ 6,204 | 🐛 208 | 🌐 Java | 📅 2026-11-20
+* [digital](https://github.com/hneemann/Digital) ⭐ 6,207 | 🐛 210 | 🌐 Java | 📅 2026-11-20
   * Digital logic designer and circuit simulator
 * [vscode-teroshdl](https://github.com/TerosTechnology/vscode-terosHDL) ⭐ 748 | 🐛 241 | 🌐 VHDL | 📅 2026-11-28
   * Full IDE for RTL development in VS Code
@@ -395,13 +395,13 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Documentation
 
-* [sphinx](https://github.com/sphinx-doc/sphinx) ⭐ 8,106 | 🐛 1,354 | 🌐 Python | 📅 2026-11-30
+* [sphinx](https://github.com/sphinx-doc/sphinx) ⭐ 8,107 | 🐛 1,358 | 🌐 Python | 📅 2026-11-30
   * Document builder
-* [nn-svg](https://github.com/alexlenail/NN-SVG) ⭐ 5,703 | 🐛 27 | 🌐 JavaScript | 📅 2026-06-02
+* [nn-svg](https://github.com/alexlenail/NN-SVG) ⭐ 5,704 | 🐛 27 | 🌐 JavaScript | 📅 2026-06-02
   * Publication-ready NN-architecture schematics
-* [wireviz](https://github.com/wireviz/WireViz) ⭐ 5,360 | 🐛 200 | 🌐 Python | 📅 2026-10-25
+* [wireviz](https://github.com/wireviz/WireViz) ⭐ 5,361 | 🐛 200 | 🌐 Python | 📅 2026-10-25
   * Docuyment cables and wiring harnesses
-* [wavedrom](https://github.com/wavedrom/wavedrom) ⭐ 3,532 | 🐛 210 | 🌐 JavaScript | 📅 2026-11-30
+* [wavedrom](https://github.com/wavedrom/wavedrom) ⭐ 3,531 | 🐛 208 | 🌐 JavaScript | 📅 2026-11-30
   * Digital timing diagram rendering engine
 * [kythe](https://github.com/chipsalliance/verible/blob/master/verilog/tools/kythe) ⭐ 1,982 | 🐛 620 | 🌐 C++ | 📅 2026-11-30
   * Verible based SystemVerilog source file indexer
@@ -438,11 +438,11 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## FPGA Design
 
-* [icestudio](https://github.com/FPGAwars/icestudio) ⭐ 1,956 | 🐛 24 | 🌐 JavaScript | 📅 2026-11-14
+* [icestudio](https://github.com/FPGAwars/icestudio) ⭐ 1,957 | 🐛 24 | 🌐 JavaScript | 📅 2026-11-14
   * Visual editor for open FPGA boards
-* [openfpgaloader](https://github.com/trabucayre/openFPGALoader) ⭐ 1,808 | 🐛 143 | 🌐 C++ | 📅 2026-11-28
+* [openfpgaloader](https://github.com/trabucayre/openFPGALoader) ⭐ 1,810 | 🐛 144 | 🌐 C++ | 📅 2026-11-28
   * Universal utility for programming FPGA
-* [f4fpga](https://github.com/chipsalliance/f4pga) ⭐ 457 | 🐛 27 | 🌐 Python | 📅 2026-11-09
+* [f4fpga](https://github.com/chipsalliance/f4pga) ⭐ 457 | 🐛 26 | 🌐 Python | 📅 2026-12-01
   * FPGA toolchain
 * [f4pga/f4pga-arch-defs](https://github.com/f4pga/f4pga-arch-defs) ⭐ 321 | 🐛 365 | 🌐 Jupyter Notebook | 📅 2026-11-12
   * FPGA architecture definitions for F4FPGA
@@ -459,15 +459,15 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Formal Verification
 
-* [z3](https://github.com/Z3Prover/z3) ⭐ 13,026 | 🐛 50 | 🌐 C++ | 📅 2026-12-01
+* [z3](https://github.com/Z3Prover/z3) ⭐ 13,031 | 🐛 56 | 🌐 C++ | 📅 2026-12-02
   * Microsoft research theorem prover
-* [cvc5](https://github.com/cvc5/cvc5) ⭐ 1,412 | 🐛 166 | 🌐 SMT | 📅 2026-12-01
+* [cvc5](https://github.com/cvc5/cvc5) ⭐ 1,414 | 🐛 157 | 🌐 SMT | 📅 2026-12-02
   * SMT automatic theorem prover
-* [sby](https://github.com/YosysHQ/sby) ⭐ 573 | 🐛 61 | 🌐 Python | 📅 2026-11-24
+* [sby](https://github.com/YosysHQ/sby) ⭐ 574 | 🐛 61 | 🌐 Python | 📅 2026-11-24
   * Front-end for Yosys-based formal verification flows.
 * [boolector](https://github.com/boolector/boolector) ⚠️ Archived
   * SMT solver for tfixed-size bit-vectors, arrays and uninterpreted functions
-* [pono](https://github.com/upscale-project/pono) ⭐ 136 | 🐛 60 | 🌐 C++ | 📅 2026-11-18
+* [pono](https://github.com/upscale-project/pono) ⭐ 137 | 🐛 60 | 🌐 C++ | 📅 2026-11-18
   * Extensible SMT-based model checker implemented in C++.
 * [autosva](https://github.com/PrincetonUniversity/AutoSVA) ⭐ 105 | 🐛 0 | 🌐 Python | 📅 2024-03-29
   * Generates FV testbenches and SVA properties based on interface annotations + GPT4
@@ -478,7 +478,7 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Linters
 
-* [verilator](https://github.com/verilator/verilator) ⭐ 4,120 | 🐛 286 | 🌐 SystemVerilog | 📅 2026-12-01
+* [verilator](https://github.com/verilator/verilator) ⭐ 4,123 | 🐛 282 | 🌐 SystemVerilog | 📅 2026-12-02
   * SystemVerilog simulator and lint system
 * [verible](https://github.com/chipsalliance/verible) ⭐ 1,982 | 🐛 620 | 🌐 C++ | 📅 2026-11-30
   * SystemVerilog developer tools, including a parser, style-linter, and formatter
@@ -491,7 +491,7 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 * [rggen](https://github.com/rggen/rggen) ⭐ 479 | 🐛 26 | 🌐 Ruby | 📅 2026-09-11
   * Configuration and status register generator
-* [systemrdl](https://github.com/SystemRDL/systemrdl-compiler) ⭐ 290 | 🐛 18 | 🌐 C++ | 📅 2026-10-07
+* [systemrdl](https://github.com/SystemRDL/systemrdl-compiler) ⭐ 290 | 🐛 19 | 🌐 C++ | 📅 2026-10-07
   * Generic compiler front-end for SystemRDL 2.0 register description language
 * [peakrdl](https://github.com/SystemRDL/PeakRDL) ⭐ 230 | 🐛 11 | 🌐 Python | 📅 2026-10-26
   * SystemRDL based control & status register (CSR) toolchain
@@ -504,13 +504,13 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Schematics
 
-* [qucs\_s](https://github.com/ra3xdh/qucs_s) ⭐ 1,478 | 🐛 21 | 🌐 C++ | 📅 2026-11-30
+* [qucs\_s](https://github.com/ra3xdh/qucs_s) ⭐ 1,487 | 🐛 23 | 🌐 C++ | 📅 2026-12-01
   * Integrated circuit simulator with Graphical User Interface
 * [openplc\_editor](https://github.com/thiagoralves/OpenPLC_Editor) ⚠️ Archived
   * IDE capable of creating programs for the OpenPLC Runtime
-* [xschem](https://github.com/StefanSchippers/xschem) ⭐ 523 | 🐛 21 | 🌐 C | 📅 2026-11-27
+* [xschem](https://github.com/StefanSchippers/xschem) ⭐ 523 | 🐛 22 | 🌐 C | 📅 2026-12-02
   * Schematic editor for VLSI/Asic/Analog custom designs
-* [kaktus2dev](https://github.com/kactus2/kactus2dev) ⭐ 266 | 🐛 36 | 🌐 C++ | 📅 2026-11-26
+* [kaktus2dev](https://github.com/kactus2/kactus2dev) ⭐ 266 | 🐛 36 | 🌐 C++ | 📅 2026-12-01
   * Graphical EDA tool based on the IP-XACT standard
 * [oregano](https://github.com/drahnr/oregano) ⭐ 235 | 🐛 61 | 🌐 C | 📅 2024-08-28
   * Schematic capture and circuit simulator
@@ -521,29 +521,29 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Electronics Simulators
 
-* [qemu](https://github.com/qemu/qemu) ⭐ 14,118 | 🐛 0 | 🌐 C | 📅 2026-12-01
+* [qemu](https://github.com/qemu/qemu) ⭐ 14,125 | 🐛 0 | 🌐 C | 📅 2026-12-01
   * Generic and open source machine & userspace emulator and virtualizer
-* [logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) ⭐ 7,997 | 🐛 158 | 🌐 Java | 📅 2026-11-30
+* [logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) ⭐ 8,001 | 🐛 150 | 🌐 Java | 📅 2026-12-02
   * Digital logic design tool and simulator
-* [verilator](https://github.com/verilator/verilator) ⭐ 4,120 | 🐛 286 | 🌐 SystemVerilog | 📅 2026-12-01
+* [verilator](https://github.com/verilator/verilator) ⭐ 4,123 | 🐛 282 | 🌐 SystemVerilog | 📅 2026-12-02
   * SystemVerilog simulator and lint system
-* [icarus](https://github.com/steveicarus/iverilog.git) ⭐ 3,767 | 🐛 246 | 🌐 Verilog | 📅 2026-11-30
+* [icarus](https://github.com/steveicarus/iverilog.git) ⭐ 3,770 | 🐛 231 | 🌐 Verilog | 📅 2026-12-02
   * Verilog IEEE-1364 simulator
-* [renode](https://github.com/renode/renode) ⭐ 3,212 | 🐛 474 | 🌐 RobotFramework | 📅 2026-11-30
+* [renode](https://github.com/renode/renode) ⭐ 3,221 | 🐛 475 | 🌐 RobotFramework | 📅 2026-12-02
   * Generic and open source machine emulator
-* [gem5](https://github.com/gem5/gem5) ⭐ 2,955 | 🐛 265 | 🌐 C++ | 📅 2026-11-30
+* [gem5](https://github.com/gem5/gem5) ⭐ 2,959 | 🐛 267 | 🌐 C++ | 📅 2026-12-01
   * Modular simulator platform for computer-system architecture research
-* [ghdl](https://github.com/ghdl/ghdl) ⭐ 2,940 | 🐛 336 | 🌐 VHDL | 📅 2026-11-28
+* [ghdl](https://github.com/ghdl/ghdl) ⭐ 2,943 | 🐛 338 | 🌐 VHDL | 📅 2026-11-28
   * VHDL 2008/93/87 simulator
-* [firesim](https://github.com/firesim/firesim) ⭐ 1,067 | 🐛 253 | 🌐 Scala | 📅 2026-11-03
+* [firesim](https://github.com/firesim/firesim) ⭐ 1,068 | 🐛 253 | 🌐 Scala | 📅 2026-11-03
   * FPGA-accelerated Cycle-accurate Hardware Simulation in the Cloud
-* [nvc](https://github.com/nickg/nvc) ⭐ 910 | 🐛 155 | 🌐 C | 📅 2026-11-29
+* [nvc](https://github.com/nickg/nvc) ⭐ 911 | 🐛 157 | 🌐 C | 📅 2026-11-29
   * VHDL compiler and simulator
-* [champsim](https://github.com/ChampSim/ChampSim) ⭐ 790 | 🐛 66 | 🌐 C++ | 📅 2026-11-13
+* [champsim](https://github.com/ChampSim/ChampSim) ⭐ 790 | 🐛 67 | 🌐 C++ | 📅 2026-11-13
   * Trace-based simulator for a microarchitecture study
 * [ramulator2](https://github.com/CMU-SAFARI/ramulator2) ⭐ 728 | 🐛 7 | 🌐 C++ | 📅 2026-11-04
   * Cycle accurate DRAM simulator
-* [noxim](https://github.com/davidepatti/noxim) ⭐ 343 | 🐛 8 | 🌐 C++ | 📅 2026-10-29
+* [noxim](https://github.com/davidepatti/noxim) ⭐ 344 | 🐛 8 | 🌐 C++ | 📅 2026-10-29
   * Network on Chip Simulator
 * [simulide](https://github.com/SimulIDE/SimulIDE) ⭐ 334 | 🐛 25 | 🌐 C++ | 📅 2021-11-04
   * SimulIDE is a simple real-time electronic circuit simulator
@@ -561,7 +561,7 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Browser-based SPICE circuit simulator
 * [xictools](https://github.com/wrcad/xictools) ⭐ 187 | 🐛 28 | 🌐 C++ | 📅 2026-11-23
   * Circuit simulation package
-* [systemc-components](https://github.com/Minres/SystemC-Components) ⭐ 140 | 🐛 9 | 🌐 C++ | 📅 2026-11-30
+* [systemc-components](https://github.com/Minres/SystemC-Components) ⭐ 140 | 🐛 9 | 🌐 C++ | 📅 2026-12-02
   * SystemC simulation productivity library
 * [sax](https://github.com/flaport/sax) ⭐ 139 | 🐛 15 | 🌐 Python | 📅 2026-11-22
   * S-parameter based frequency domain circuit simulation
@@ -582,11 +582,11 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Verification Frameworks
 
-* [cocotb](https://github.com/cocotb/cocotb) ⭐ 2,595 | 🐛 398 | 🌐 Python | 📅 2026-11-30
+* [cocotb](https://github.com/cocotb/cocotb) ⭐ 2,596 | 🐛 392 | 🌐 Python | 📅 2026-12-01
   * Python based cosimulation library for VHDL and Verilog testbenches
 * [openplc\_v3](https://github.com/thiagoralves/OpenPLC_v3) ⚠️ Archived
   * OpenPLC Runtime version 3
-* [riscv-dv](https://github.com/chipsalliance/riscv-dv) ⭐ 1,384 | 🐛 173 | 🌐 Python | 📅 2026-10-28
+* [riscv-dv](https://github.com/chipsalliance/riscv-dv) ⭐ 1,387 | 🐛 173 | 🌐 Python | 📅 2026-10-28
   * Random instruction generator for RISC-V processor verification
 * [pyspice](https://github.com/PySpice-org/PySpice) ⭐ 883 | 🐛 208 | 🌐 Python | 📅 2026-09-03
   * Python interface for ngspice and xyce
@@ -596,11 +596,11 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Functional verification project for the CORE-V family of RISC-V cores
 * [opentimer](https://github.com/OpenTimer/OpenTimer) ⭐ 725 | 🐛 66 | 🌐 Verilog | 📅 2025-12-26
   * High performance static timing analysis
-* [opensta](https://github.com/The-OpenROAD-Project/OpenSTA) ⭐ 656 | 🐛 31 | 🌐 Verilog | 📅 2026-11-23
+* [opensta](https://github.com/The-OpenROAD-Project/OpenSTA) ⭐ 658 | 🐛 31 | 🌐 Verilog | 📅 2026-12-01
   * Signoff quality STA engine used by OpenRoad
-* [pyuvm](https://github.com/pyuvm/pyuvm) ⭐ 580 | 🐛 8 | 🌐 Python | 📅 2026-11-30
+* [pyuvm](https://github.com/pyuvm/pyuvm) ⭐ 580 | 🐛 7 | 🌐 Python | 📅 2026-12-01
   * SystemVerilog UVM written in Python
-* [uvvm](https://github.com/UVVM/UVVM) ⭐ 472 | 🐛 8 | 🌐 VHDL | 📅 2026-11-10
+* [uvvm](https://github.com/UVVM/UVVM) ⭐ 472 | 🐛 9 | 🌐 VHDL | 📅 2026-11-10
   * Library for making very structured VHDL-based testbenches.
 * [cocotbext-axi](https://github.com/alexforencich/cocotbext-axi) ⭐ 370 | 🐛 67 | 🌐 Python | 📅 2026-08-24
   * AXI interface modules for Cocotb
@@ -610,7 +610,7 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Instruction Set Generator for RISC-V
 * [maestro](https://github.com/maestro-project/maestro) ⭐ 267 | 🐛 19 | 🌐 MATLAB | 📅 2024-04-15
   * Analytical cost model evaluating DNN mappings (dataflows and tiling)
-* [cocotbext-pcie](https://github.com/alexforencich/cocotbext-pcie) ⭐ 219 | 🐛 17 | 🌐 Python | 📅 2026-08-25
+* [cocotbext-pcie](https://github.com/alexforencich/cocotbext-pcie) ⭐ 220 | 🐛 17 | 🌐 Python | 📅 2026-08-25
   * PCI express simulation framework for Cocotb
 * [openvaf](https://github.com/pascalkuthe/OpenVAF) ⭐ 205 | 🐛 69 | 🌐 Rust | 📅 2024-08-20
   * Next generation Verilog-A compiler
@@ -665,15 +665,15 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Physics
 
-* [meep](https://github.com/NanoComp/meep) ⭐ 1,866 | 🐛 399 | 🌐 C++ | 📅 2026-11-29
+* [meep](https://github.com/NanoComp/meep) ⭐ 1,868 | 🐛 399 | 🌐 C++ | 📅 2026-12-02
   * Finite-difference-time-domain (FDTD) electromagneic simulation
-* [elmer](https://github.com/ElmerCSC/elmerfem) ⭐ 1,798 | 🐛 101 | 🌐 Fortran | 📅 2026-11-30
+* [elmer](https://github.com/ElmerCSC/elmerfem) ⭐ 1,802 | 🐛 100 | 🌐 Fortran | 📅 2026-12-02
   * Finite Element Solver
-* [paraview](https://github.com/Kitware/ParaView) ⭐ 1,736 | 🐛 8 | 🌐 C++ | 📅 2026-12-01
+* [paraview](https://github.com/Kitware/ParaView) ⭐ 1,737 | 🐛 8 | 🌐 C++ | 📅 2026-12-02
   * Data Analysis and Visualization Application
-* [scikit-rf](https://github.com/scikit-rf/scikit-rf) ⭐ 973 | 🐛 64 | 🌐 Python | 📅 2026-11-27
+* [scikit-rf](https://github.com/scikit-rf/scikit-rf) ⭐ 971 | 🐛 61 | 🌐 Python | 📅 2026-12-01
   * RF and Microwave Engineering Scikit
-* [hotspot](https://github.com/uvahotspot/HotSpot) ⭐ 185 | 🐛 16 | 🌐 C | 📅 2023-11-06
+* [hotspot](https://github.com/uvahotspot/HotSpot) ⭐ 186 | 🐛 16 | 🌐 C | 📅 2023-11-06
   * Thermal modeling tool for use in architectural studies
 * [femwell](https://github.com/HelgeGehring/femwell) ⭐ 183 | 🐛 70 | 🌐 Python | 📅 2026-05-04
   * Finite element based simulation tool for integrated circuits, electric and photonic
@@ -684,11 +684,11 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Waveform Viewers
 
-* [gtkwave](https://github.com/gtkwave/gtkwave) ⭐ 1,053 | 🐛 210 | 🌐 C | 📅 2026-11-12
+* [gtkwave](https://github.com/gtkwave/gtkwave) ⭐ 1,053 | 🐛 211 | 🌐 C | 📅 2026-11-12
   * GTK+ based VCD waveform viewer
-* [konata](https://github.com/shioyadan/Konata) ⭐ 593 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-01
+* [konata](https://github.com/shioyadan/Konata) ⭐ 593 | 🐛 9 | 🌐 TypeScript | 📅 2026-12-02
   * Instruction pipeline visualizer for Gem5
-* [scopy](https://github.com/analogdevicesinc/scopy) ⭐ 503 | 🐛 81 | 🌐 C++ | 📅 2026-11-27
+* [scopy](https://github.com/analogdevicesinc/scopy) ⭐ 504 | 🐛 81 | 🌐 C++ | 📅 2026-11-27
   * Software oscilloscope and signal analysis toolset
 * [iio-oscilloscope](https://github.com/analogdevicesinc/iio-oscilloscope) ⭐ 348 | 🐛 38 | 🌐 C | 📅 2026-11-19
   * GTK+ based oscilloscope application for interfacing with various IIO devices
@@ -708,7 +708,7 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * D3.js based wave (signal) visualizer
 * [spyci](https://github.com/gmagno/spyci) ⭐ 54 | 🐛 10 | 🌐 Python | 📅 2022-12-26
   * Python package to parse spice raw data files
-* [scviewer](https://github.com/Minres/SCViewer) ⭐ 22 | 🐛 0 | 🌐 Java | 📅 2026-11-30
+* [scviewer](https://github.com/Minres/SCViewer) ⭐ 22 | 🐛 0 | 🌐 Java | 📅 2026-12-01
   * Eclipse plugins to display VCD (e.g. created by SystemC VCD trace).
 * [sigrok](https://github.com/sigrokproject)
   * Portable, signal analysis software suite (logic analyzers, scopes, multimeters, and more)
@@ -717,41 +717,41 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Accelerators
 
-* [vortex](https://github.com/vortexgpgpu/vortex) ⭐ 2,457 | 🐛 23 | 🌐 Verilog | 📅 2026-11-30
+* [vortex](https://github.com/vortexgpgpu/vortex) ⭐ 2,460 | 🐛 33 | 🌐 Verilog | 📅 2026-12-02
   * Full-system RISCV-based GPGPU processor
-* [nyuziprocessor](https://github.com/jbush001/NyuziProcessor) ⭐ 2,244 | 🐛 89 | 🌐 C | 📅 2026-11-01
+* [nyuziprocessor](https://github.com/jbush001/NyuziProcessor) ⭐ 2,245 | 🐛 89 | 🌐 C | 📅 2026-11-01
   * GPGPU microprocessor architecture
-* [nvdla](https://github.com/nvdla/hw) ⭐ 2,219 | 🐛 204 | 🌐 Verilog | 📅 2022-03-02
+* [nvdla](https://github.com/nvdla/hw) ⭐ 2,218 | 🐛 204 | 🌐 Verilog | 📅 2022-03-02
   * NVIDIA Deep Learning Accelerator (NVDLA)
-* [gemmini](https://github.com/ucb-bar/gemmini) ⭐ 1,605 | 🐛 134 | 🌐 Scala | 📅 2026-11-30
+* [gemmini](https://github.com/ucb-bar/gemmini) ⭐ 1,609 | 🐛 134 | 🌐 Scala | 📅 2026-11-30
   * Berkeley Spatial Array Generator
-* [verigpu](https://github.com/hughperkins/VeriGPU) ⭐ 1,476 | 🐛 11 | 🌐 SystemVerilog | 📅 2024-11-22
+* [verigpu](https://github.com/hughperkins/VeriGPU) ⭐ 1,477 | 🐛 11 | 🌐 SystemVerilog | 📅 2024-11-22
   * OpenSource GPU, loosely based on RISC-V ISA
-* [finn](https://github.com/Xilinx/finn) ⭐ 1,102 | 🐛 25 | 🌐 Python | 📅 2026-12-01
+* [finn](https://github.com/Xilinx/finn) ⭐ 1,102 | 🐛 27 | 🌐 Python | 📅 2026-12-02
   * Quantized NN to FPGA dataflow accelerator generator
-* [fpu](https://github.com/dawsonjon/fpu) ⭐ 766 | 🐛 15 | 🌐 Verilog | 📅 2023-03-13
+* [fpu](https://github.com/dawsonjon/fpu) ⭐ 767 | 🐛 15 | 🌐 Verilog | 📅 2023-03-13
   * Synthesizable ieee 754 floating point library in verilog
-* [pyfda](https://github.com/chipmuenk/pyFDA) ⭐ 738 | 🐛 37 | 🌐 Python | 📅 2026-11-25
+* [pyfda](https://github.com/chipmuenk/pyFDA) ⭐ 739 | 🐛 37 | 🌐 Python | 📅 2026-11-25
   * Python Filter Design Analysis Tool
 * [gplgpu](https://github.com/asicguy/gplgpu) ⭐ 706 | 🐛 7 | 🌐 VHDL | 📅 2014-08-31
   * GPL v3 2D/3D graphics engine in verilog
-* [ara](https://github.com/pulp-platform/ara) ⭐ 578 | 🐛 199 | 🌐 C | 📅 2026-11-30
+* [ara](https://github.com/pulp-platform/ara) ⭐ 579 | 🐛 199 | 🌐 C | 📅 2026-11-30
   * Vector Unit, compatible with the RISC-V Vector Extension
 * [openofdm](https://github.com/jhshi/openofdm) ⭐ 485 | 🐛 17 | 🌐 Verilog | 📅 2023-01-29
   * 802.11 OFDM PHY decoder
-* [aes](https://github.com/secworks/aes) ⭐ 474 | 🐛 0 | 🌐 Verilog | 📅 2026-11-30
+* [aes](https://github.com/secworks/aes) ⭐ 474 | 🐛 0 | 🌐 Verilog | 📅 2026-12-01
   * Symmetric block cipher AES (Advanced Encryption Standard)
-* [sha256](https://github.com/secworks/sha256) ⭐ 399 | 🐛 0 | 🌐 Verilog | 📅 2025-12-15
+* [sha256](https://github.com/secworks/sha256) ⭐ 399 | 🐛 0 | 🌐 Verilog | 📅 2026-12-01
   * SHA-256 hash function (NIST FIPS 180-4)
 * [tvm-vta](https://github.com/apache/tvm-vta) ⭐ 376 | 🐛 5 | 🌐 Scala | 📅 2024-04-10
   * Opwn, modular, deep learning accelerator
 * [nngen](https://github.com/NNgen/nngen) ⭐ 369 | 🐛 34 | 🌐 Python | 📅 2023-10-17
   * Fully-Customizable Hardware Synthesis Compiler for Deep Neural Network
+* [h265-encoder-rtl](https://github.com/openasic-org/h265-encoder-rtl) ⭐ 295 | 🐛 4 | 🌐 Verilog | 📅 2023-04-09
+  * H.265 Video Encoder IP Core
 * [project-zipline](https://github.com/opencomputeproject/Project-Zipline) ⭐ 295 | 🐛 9 | 🌐 Verilog | 📅 2023-04-11
   * Zipline lossless compression implementation
-* [h265-encoder-rtl](https://github.com/openasic-org/h265-encoder-rtl) ⭐ 294 | 🐛 4 | 🌐 Verilog | 📅 2023-04-09
-  * H.265 Video Encoder IP Core
-* [core\_jpeg](https://github.com/ultraembedded/core_jpeg) ⭐ 284 | 🐛 7 | 🌐 Verilog | 📅 2022-03-05
+* [core\_jpeg](https://github.com/ultraembedded/core_jpeg) ⭐ 285 | 🐛 7 | 🌐 Verilog | 📅 2022-03-05
   * High throughput JPEG decoder in Verilog for FPGA
 * [spiral](https://github.com/spiral-software/spiral-software) ⭐ 245 | 🐛 11 | 🌐 Shell | 📅 2026-09-01
   * Spiral based FFT generator
@@ -777,7 +777,7 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Viterbi decoder (2,1,3) (3,2,2) (2,1,3) (3,2,2)
 * [ranc](https://github.com/UA-RCL/RANC) ⭐ 62 | 🐛 7 | 🌐 VHDL | 📅 2024-01-29
   * Reconfigurable architecture for neuromorphic computing
-* [sha512](https://github.com/secworks/sha512) ⭐ 47 | 🐛 1 | 🌐 Verilog | 📅 2026-01-17
+* [sha512](https://github.com/secworks/sha512) ⭐ 47 | 🐛 1 | 🌐 Verilog | 📅 2026-12-01
   * SHA-512 hash function (NIST FIPS 180-4)
 * [bfg](https://github.com/growly/bfg) ⭐ 22 | 🐛 9 | 🌐 SourcePawn | 📅 2026-11-27
   * Compiler for Reduced-Complexity Reconfigurable Fabrics
@@ -801,17 +801,17 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## AXI
 
-* [axi](https://github.com/pulp-platform/axi) ⭐ 1,769 | 🐛 73 | 🌐 SystemVerilog | 📅 2026-11-23
+* [axi](https://github.com/pulp-platform/axi) ⭐ 1,771 | 🐛 73 | 🌐 SystemVerilog | 📅 2026-11-23
   * (Pulp) AXI SystemVerilog synthesizable IP
 * [verilog-axis](https://github.com/alexforencich/verilog-axis) ⭐ 932 | 🐛 22 | 🌐 Python | 📅 2025-02-27
   * (Forencich) Verilog AXI stream components for FPGA implementation
 * [wb2axip](https://github.com/ZipCPU/wb2axip) ⭐ 717 | 🐛 7 | 🌐 Verilog | 📅 2026-09-11
   * AXI-Wishbone bus bridges
-* [tvip-axi](https://github.com/taichi-ishitani/tvip-axi) ⭐ 486 | 🐛 8 | 🌐 SystemVerilog | 📅 2026-10-01
+* [tvip-axi](https://github.com/taichi-ishitani/tvip-axi) ⭐ 487 | 🐛 8 | 🌐 SystemVerilog | 📅 2026-10-01
   * UVM based AMBA AXI VIP
 * [cocotbext-axi](https://github.com/alexforencich/cocotbext-axi) ⭐ 370 | 🐛 67 | 🌐 Python | 📅 2026-08-24
   * AXI interface modules for Cocotb
-* [axi-crossbar](https://github.com/dpretet/axi-crossbar) ⭐ 252 | 🐛 12 | 🌐 SystemVerilog | 📅 2026-05-25
+* [axi-crossbar](https://github.com/dpretet/axi-crossbar) ⭐ 253 | 🐛 12 | 🌐 SystemVerilog | 📅 2026-05-25
   * AXI4 crossbar implemented in SystemVerilog
 * [tvip-apb](https://github.com/taichi-ishitani/tvip-apb) ⭐ 37 | 🐛 1 | 🌐 SystemVerilog | 📅 2023-11-07
   * UVM based AMBA APB VIP
@@ -824,7 +824,7 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Repository for Known Good Analog Designs (KGDs)
 * [open-pmic](https://github.com/westonb/open-pmic) ⭐ 39 | 🐛 0 | 🌐 Tcl | 📅 2021-06-17
   * Current mode buck converter on the SKY130 PDK
-* [analog\_blocks](https://github.com/mabrains/Analog_blocks) ⭐ 34 | 🐛 1 | 🌐 Python | 📅 2022-07-30
+* [analog\_blocks](https://github.com/mabrains/Analog_blocks) ⭐ 35 | 🐛 1 | 🌐 Python | 📅 2022-07-30
   * Basic building blocks (OTA, BandGap and LDO) in Skywater 130nm.
 
 ## Chip Packaging
@@ -847,17 +847,17 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Connectivity
 
-* [verilog-ethernet](https://github.com/alexforencich/verilog-ethernet) ⭐ 3,180 | 🐛 141 | 🌐 Verilog | 📅 2025-02-27
+* [verilog-ethernet](https://github.com/alexforencich/verilog-ethernet) ⭐ 3,183 | 🐛 141 | 🌐 Verilog | 📅 2025-02-27
   * Verilog Ethernet components for FPGA implementation
-* [verilog-pcie](https://github.com/alexforencich/verilog-pcie) ⭐ 1,688 | 🐛 43 | 🌐 Verilog | 📅 2024-04-26
+* [verilog-pcie](https://github.com/alexforencich/verilog-pcie) ⭐ 1,689 | 🐛 43 | 🌐 Verilog | 📅 2024-04-26
   * Verilog PCI express components
 * [hdmi](https://github.com/hdl-util/hdmi) ⭐ 1,316 | 🐛 20 | 🌐 SystemVerilog | 📅 2026-11-10
   * Send video/audio over HDMI on an FPGA
-* [usb3\_camera](https://github.com/circuitvalley/USB_C_Industrial_Camera_FPGA_USB3) ⭐ 1,174 | 🐛 0 | 🌐 Verilog | 📅 2026-09-13
+* [usb3\_camera](https://github.com/circuitvalley/USB_C_Industrial_Camera_FPGA_USB3) ⭐ 1,175 | 🐛 0 | 🌐 Verilog | 📅 2026-09-13
   * USB C Industrial Camera Project
-* [litepice](https://github.com/enjoy-digital/litepcie) ⭐ 757 | 🐛 36 | 🌐 Python | 📅 2026-11-25
+* [litepice](https://github.com/enjoy-digital/litepcie) ⭐ 758 | 🐛 36 | 🌐 Python | 📅 2026-11-25
   * Small footprint and configurable PCIe core
-* [verilog-i2c](https://github.com/alexforencich/verilog-i2c) ⭐ 731 | 🐛 13 | 🌐 Verilog | 📅 2025-02-27
+* [verilog-i2c](https://github.com/alexforencich/verilog-i2c) ⭐ 732 | 🐛 13 | 🌐 Verilog | 📅 2025-02-27
   * Verilog I2C interface for FPGA implementation
 * [vivado-library](https://github.com/Digilent/vivado-library) ⭐ 710 | 🐛 29 | 🌐 C | 📅 2026-10-13
   * IP cores and interface definitions compatible with Xilinx Vivado IP Catalog
@@ -867,9 +867,9 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Verilog UART
 * [litedram](https://github.com/enjoy-digital/litedram) ⭐ 593 | 🐛 32 | 🌐 Python | 📅 2026-11-25
   * Small footprint and configurable DRAM (litex)
-* [liteeth](https://github.com/enjoy-digital/liteeth) ⭐ 312 | 🐛 42 | 🌐 Python | 📅 2026-11-26
+* [liteeth](https://github.com/enjoy-digital/liteeth) ⭐ 312 | 🐛 42 | 🌐 Python | 📅 2026-12-01
   * Small footprint and configurable Ethernet core
-* [openserdes](https://github.com/SparcLab/OpenSERDES) ⭐ 311 | 🐛 8 | 🌐 Verilog | 📅 2022-03-26
+* [openserdes](https://github.com/SparcLab/OpenSERDES) ⭐ 312 | 🐛 8 | 🌐 Verilog | 📅 2022-03-26
   * Digitally synthesizable architecture for SerDes using Skywater130
 * [idma](https://github.com/pulp-platform/iDMA) ⭐ 261 | 🐛 45 | 🌐 SystemVerilog | 📅 2026-11-30
   * Modular, parametrizable, and highly flexible Data Movement Accelerator
@@ -918,19 +918,19 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## CPUs
 
-* [openxiangshan](https://github.com/OpenXiangShan/XiangShan) ⭐ 7,441 | 🐛 437 | 🌐 Scala | 📅 2026-12-01
+* [openxiangshan](https://github.com/OpenXiangShan/XiangShan) ⭐ 7,445 | 🐛 430 | 🌐 Scala | 📅 2026-12-02
   * Open-source high-performance RISC-V processor
 * [picorv32](https://github.com/YosysHQ/picorv32) ⚠️ Archived
   * Size-Optimized RISC-V CPU
-* [rocket-chip](https://github.com/chipsalliance/rocket-chip) ⭐ 3,916 | 🐛 370 | 🌐 Scala | 📅 2026-11-24
+* [rocket-chip](https://github.com/chipsalliance/rocket-chip) ⭐ 3,917 | 🐛 370 | 🌐 Scala | 📅 2026-11-24
   * Linux capable RISC-V Rocket Chip Generator
-* [cva6](https://github.com/openhwgroup/cva6) ⭐ 3,225 | 🐛 362 | 🌐 Assembly | 📅 2026-11-30
+* [cva6](https://github.com/openhwgroup/cva6) ⭐ 3,228 | 🐛 342 | 🌐 Assembly | 📅 2026-12-02
   * Linux capable RISC-V CPU
-* [neorv32](https://github.com/stnolting/neorv32) ⭐ 2,323 | 🐛 12 | 🌐 VHDL | 📅 2026-11-29
+* [neorv32](https://github.com/stnolting/neorv32) ⭐ 2,325 | 🐛 14 | 🌐 VHDL | 📅 2026-11-29
   * Customizable and highly extensible MCU-class 32-bit RISC-V (VHDL)
-* [ibex](https://github.com/lowRISC/ibex) ⭐ 2,201 | 🐛 294 | 🌐 SystemVerilog | 📅 2026-11-30
+* [ibex](https://github.com/lowRISC/ibex) ⭐ 2,203 | 🐛 297 | 🌐 SystemVerilog | 📅 2026-11-30
   * Small 32 bit RISC-V CPU core
-* [serv](https://github.com/olofk/serv) ⭐ 1,929 | 🐛 45 | 🌐 Verilog | 📅 2026-08-25
+* [serv](https://github.com/olofk/serv) ⭐ 1,930 | 🐛 45 | 🌐 Verilog | 📅 2026-08-25
   * SErial RISC-V CPU
 * [cores-swerv](https://github.com/chipsalliance/Cores-SweRV) ⭐ 979 | 🐛 31 | 🌐 SystemVerilog | 📅 2026-07-16
   * SweRV EH1 RISC-Vcore
@@ -938,21 +938,21 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Linux-capable RISC-V multicore
 * [core-v-verif](https://github.com/openhwgroup/core-v-verif) ⭐ 745 | 🐛 169 | 🌐 Assembly | 📅 2026-11-23
   * Functional verification project for the CORE-V family of RISC-V cores
-* [microwatt](https://github.com/antonblanchard/microwatt) ⭐ 730 | 🐛 54 | 🌐 Verilog | 📅 2026-08-12
+* [microwatt](https://github.com/antonblanchard/microwatt) ⭐ 731 | 🐛 54 | 🌐 Verilog | 📅 2026-08-12
   * Open POWER ISA softcore written in VHDL 2008
-* [cvw](https://github.com/openhwgroup/cvw) ⭐ 675 | 🐛 57 | 🌐 SystemVerilog | 📅 2026-11-30
+* [cvw](https://github.com/openhwgroup/cvw) ⭐ 677 | 🐛 57 | 🌐 SystemVerilog | 📅 2026-12-02
   * Configurable RISC-V Processor for RISC-V System-on-Chip Design textbook.
-* [ara](https://github.com/pulp-platform/ara) ⭐ 578 | 🐛 199 | 🌐 C | 📅 2026-11-30
+* [ara](https://github.com/pulp-platform/ara) ⭐ 579 | 🐛 199 | 🌐 C | 📅 2026-11-30
   * 64-bit Vector unit coprocessor to Ccva6
-* [cfu-playground](https://github.com/google/CFU-Playground/) ⭐ 573 | 🐛 142 | 🌐 Verilog | 📅 2026-02-26
+* [cfu-playground](https://github.com/google/CFU-Playground/) ⭐ 574 | 🐛 142 | 🌐 Verilog | 📅 2026-02-26
   * Famework for playing with custom opcodes to accelerate TensorFlow Lite for Microcontrollers
 * [vroom](https://github.com/MoonbaseOtago/vroom) ⭐ 524 | 🐛 8 | 🌐 Verilog | 📅 2024-09-02
   * High performance RISC-V CPU
-* [cores-swerv-el2](https://github.com/chipsalliance/Cores-SweRV-EL2) ⭐ 357 | 🐛 64 | 🌐 SystemVerilog | 📅 2026-12-01
+* [cores-swerv-el2](https://github.com/chipsalliance/Cores-SweRV-EL2) ⭐ 356 | 🐛 66 | 🌐 SystemVerilog | 📅 2026-12-02
   * SweRV EL2 RISC-V Core
-* [veer](https://github.com/chipsalliance/Cores-VeeR-EL2) ⭐ 357 | 🐛 64 | 🌐 SystemVerilog | 📅 2026-12-01
+* [veer](https://github.com/chipsalliance/Cores-VeeR-EL2) ⭐ 356 | 🐛 66 | 🌐 SystemVerilog | 📅 2026-12-02
   * 32-bit integer machine-mode RISC-V CPU
-* [cv32e40x](https://github.com/openhwgroup/cv32e40x) ⭐ 289 | 🐛 46 | 🌐 SystemVerilog | 📅 2024-11-06
+* [cv32e40x](https://github.com/openhwgroup/cv32e40x) ⭐ 290 | 🐛 46 | 🌐 SystemVerilog | 📅 2024-11-06
   * RV32IMFCX RISC-V 4-stage compute RISC-V CPU
 * [a2i](https://github.com/openpower-cores/a2i) ⚠️ Archived
   * A2I POWER processor core RTL (VHDL)
@@ -966,16 +966,16 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Simple 64-bit RISC-V multicore processor
 * [lizard](https://github.com/cornell-brg/lizard) ⭐ 94 | 🐛 1 | 🌐 Python | 📅 2019-07-29
   * Cornell modular RV64IM Out-of-Order Processor Built with PyMTL
-* [cve2](https://github.com/openhwgroup/cve2) ⭐ 75 | 🐛 173 | 🌐 SystemVerilog | 📅 2026-10-09
+* [cve2](https://github.com/openhwgroup/cve2) ⭐ 75 | 🐛 174 | 🌐 SystemVerilog | 📅 2026-10-09
   * Small two-stage 32 bit RISC-V CPU core (RV32IMC/EMC)
 * [rioschip](https://github.com/b224hisl/rioschip) ⭐ 33 | 🐛 0 | 🌐 Verilog | 📅 2022-11-25
   * Out of order RISC-V core
 
 ## FPGA Architectures
 
-* [openfpga](https://github.com/lnis-uofu/OpenFPGA) ⭐ 1,168 | 🐛 176 | 🌐 Verilog | 📅 2026-12-01
+* [openfpga](https://github.com/lnis-uofu/OpenFPGA) ⭐ 1,170 | 🐛 176 | 🌐 Verilog | 📅 2026-12-02
   * FPGA IP Generator
-* [fabulous](https://github.com/FPGA-Research-Manchester/FABulous) ⭐ 319 | 🐛 105 | 🌐 Python | 📅 2026-11-30
+* [fabulous](https://github.com/FPGA-Research-Manchester/FABulous) ⭐ 320 | 🐛 106 | 🌐 Python | 📅 2026-12-02
   * Fabric generator and CAD tools
 * [prga](https://github.com/PrincetonUniversity/prga) ⭐ 213 | 🐛 8 | 🌐 SCSS | 📅 2024-08-08
   * Open-source FPGA research and prototyping framework
@@ -984,7 +984,7 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Libraries
 
-* [hdl](https://github.com/analogdevicesinc/hdl) ⭐ 2,071 | 🐛 88 | 🌐 Tcl | 📅 2026-11-28
+* [hdl](https://github.com/analogdevicesinc/hdl) ⭐ 2,071 | 🐛 88 | 🌐 Tcl | 📅 2026-12-01
   * Library of Analog Deveices specific components
 * [basic\_verilog](https://github.com/pConst/basic_verilog) ⭐ 2,036 | 🐛 0 | 🌐 Verilog | 📅 2026-03-12
   * Library of SystemVerilog components
@@ -994,7 +994,7 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Open Logic FPGA Standard Library
 * [common\_cells](https://github.com/pulp-platform/common_cells) ⭐ 818 | 🐛 21 | 🌐 SystemVerilog | 📅 2026-11-15
   * Library of SystemVerilog components
-* [basejump\_stl](https://github.com/bespoke-silicon-group/basejump_stl) ⭐ 697 | 🐛 146 | 🌐 SystemVerilog | 📅 2026-11-24
+* [basejump\_stl](https://github.com/bespoke-silicon-group/basejump_stl) ⭐ 698 | 🐛 146 | 🌐 SystemVerilog | 📅 2026-11-24
   * Library of SystemVerilog components
 * [cvfpu](https://github.com/openhwgroup/cvfpu) ⭐ 658 | 🐛 21 | 🌐 SystemVerilog | 📅 2026-11-25
   * Parametric floating-point unit
@@ -1002,9 +1002,9 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Dual clock asynchronous FIFO
 * [surf](https://github.com/slaclab/surf) ⭐ 479 | 🐛 27 | 🌐 VHDL | 📅 2026-11-18
   * Giant VHDL library for FPGA development
-* [berkeley-hardfloat](https://github.com/ucb-bar/berkeley-hardfloat) ⭐ 399 | 🐛 25 | 🌐 Scala | 📅 2026-08-19
+* [berkeley-hardfloat](https://github.com/ucb-bar/berkeley-hardfloat) ⭐ 399 | 🐛 24 | 🌐 Scala | 📅 2026-12-01
   * Berkeley hardware floating point units
-* [lambdapdk](https://github.com/siliconcompiler/lambdapdk) ⭐ 149 | 🐛 4 | 🌐 SourcePawn | 📅 2026-11-09
+* [lambdapdk](https://github.com/siliconcompiler/lambdapdk) ⭐ 151 | 🐛 4 | 🌐 SourcePawn | 📅 2026-12-01
   * Library of open source Process Design Kits (PDKs)
 * [vlsiffra](https://github.com/antonblanchard/vlsiffra) ⭐ 123 | 🐛 17 | 🌐 Python | 📅 2023-09-20
   * Fast and efficient standard cell based adders and multipliers
@@ -1023,7 +1023,7 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ## Memory
 
-* [openram](https://github.com/VLSIDA/OpenRAM) ⭐ 1,185 | 🐛 29 | 🌐 Python | 📅 2026-10-29
+* [openram](https://github.com/VLSIDA/OpenRAM) ⭐ 1,186 | 🐛 29 | 🌐 Python | 📅 2026-10-29
   * Static random access memory (SRAM) compiler.
 * [cv-hpdcache](https://github.com/openhwgroup/cv-hpdcache) ⭐ 124 | 🐛 9 | 🌐 SystemVerilog | 📅 2026-11-27
   * High-Performance L1 Dcache
@@ -1033,22 +1033,22 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * 128KB AXI cache (32-bit in, 256-bit out)
 * [bsg\_fakeram](https://github.com/bespoke-silicon-group/bsg_fakeram) ⭐ 47 | 🐛 5 | 🌐 Python | 📅 2023-01-13
   * Fake RAM generator
-* [lake](https://github.com/StanfordAHA/lake) ⭐ 24 | 🐛 14 | 🌐 Python | 📅 2026-11-26
+* [lake](https://github.com/StanfordAHA/lake) ⭐ 24 | 🐛 14 | 🌐 Python | 📅 2026-12-01
   * Synthesizable memory generator
 
 ## Systems
 
-* [litex](https://github.com/enjoy-digital/litex) ⭐ 4,221 | 🐛 108 | 🌐 Python | 📅 2026-11-27
+* [litex](https://github.com/enjoy-digital/litex) ⭐ 4,222 | 🐛 111 | 🌐 Python | 📅 2026-12-01
   * SoC builder framework
-* [opentitan](https://github.com/lowRISC/opentitan) ⭐ 3,799 | 🐛 2,204 | 🌐 SystemVerilog | 📅 2026-11-30
+* [opentitan](https://github.com/lowRISC/opentitan) ⭐ 3,804 | 🐛 2,218 | 🌐 SystemVerilog | 📅 2026-12-02
   * Open source silicon root of trust
 * [metroboy](https://github.com/aappleby/metroboy) ⭐ 1,182 | 🐛 4 | 🌐 C++ | 📅 2025-02-23
   * Gate-level simulators and tools for the original Game Boy
-* [openwifi-hw](https://github.com/open-sdr/openwifi-hw) ⭐ 922 | 🐛 20 | 🌐 Verilog | 📅 2026-10-13
+* [openwifi-hw](https://github.com/open-sdr/openwifi-hw) ⭐ 923 | 🐛 20 | 🌐 Verilog | 📅 2026-10-13
   * IEEE 802.11 WiFi baseband FPGA (chip) design
 * [openpiton](https://github.com/PrincetonUniversity/openpiton) ⭐ 852 | 🐛 61 | 🌐 Assembly | 📅 2026-10-30
   * General purpose, multithreaded manycore processor
-* [pulp](https://github.com/pulp-platform/pulp) ⭐ 573 | 🐛 39 | 🌐 SystemVerilog | 📅 2026-11-30
+* [pulp](https://github.com/pulp-platform/pulp) ⭐ 573 | 🐛 39 | 🌐 SystemVerilog | 📅 2026-12-02
   * Multicore RISC-V based SoC
 * [verilogboy](https://github.com/zephray/VerilogBoy) ⭐ 554 | 🐛 5 | 🌐 Verilog | 📅 2022-12-10
   * Game Boy compatible machine with Verilog
@@ -1056,9 +1056,9 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * KiwiSDR: BeagleBone web-accessible GPS/SDR
 * [pulpissimo](https://github.com/pulp-platform/pulpissimo) ⭐ 503 | 🐛 140 | 🌐 SystemVerilog | 📅 2026-05-08
   * Single core RISC-V based SoC
-* [caliptra](https://github.com/chipsalliance/caliptra) ⭐ 499 | 🐛 165 | 📅 2026-11-30
+* [caliptra](https://github.com/chipsalliance/caliptra) ⭐ 499 | 🐛 167 | 📅 2026-11-30
   * Caliptra Root of Trust Architecture
-* [esp](https://github.com/sld-columbia/esp) ⭐ 442 | 🐛 26 | 🌐 C | 📅 2026-11-26
+* [esp](https://github.com/sld-columbia/esp) ⭐ 442 | 🐛 27 | 🌐 C | 📅 2026-11-26
   * Heterogeneous SoC architecture and IP design platform
 * [falcon](https://github.com/falkenber9/falcon) ⭐ 370 | 🐛 16 | 🌐 C++ | 📅 2023-10-13
   * Fast Analysis of LTE Control channels
@@ -1068,7 +1068,7 @@ A curated list of awesome open source hardware tools, generators, and reusable d
   * Extendable and configurable RISC-V SoC
 * [bsg\_manycore](https://github.com/bespoke-silicon-group/bsg_manycore) ⭐ 309 | 🐛 82 | 🌐 SystemVerilog | 📅 2026-11-29
   * Tile based architecture designed for efficiency & scalability
-* [caliptra-rtl](https://github.com/chipsalliance/caliptra-rtl) ⭐ 164 | 🐛 174 | 🌐 SystemVerilog | 📅 2026-11-30
+* [caliptra-rtl](https://github.com/chipsalliance/caliptra-rtl) ⭐ 164 | 🐛 174 | 🌐 SystemVerilog | 📅 2026-12-02
   * Caliptra Root of Trust (RTL)
 * [wulpus](https://github.com/pulp-bio/wulpus) ⭐ 136 | 🐛 5 | 🌐 C | 📅 2026-09-30
   * Wearable low-power ultrasound probe
@@ -1132,15 +1132,15 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 * [drom](https://github.com/drom/awesome-hdl) ⭐ 1,181 | 🐛 5 | 📅 2026-10-27
   * HDL languages
-* [delftopenhardware](https://github.com/delftopenhardware/awesome-open-hardware) ⭐ 1,137 | 🐛 5 | 📅 2026-11-30
+* [delftopenhardware](https://github.com/delftopenhardware/awesome-open-hardware) ⭐ 1,138 | 🐛 5 | 📅 2026-11-30
   * Open hardware materials
 * [kicad-3rd-party-tools](https://github.com/devbisme/kicad-3rd-party-tools) ⭐ 853 | 🐛 7 | 📅 2026-05-15
   * List of 3rd party KiCad software packages
-* [semiconduoctor-startups](https://github.com/aolofsson/awesome-semiconductor-startups) ⭐ 801 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-27
+* [semiconduoctor-startups](https://github.com/aolofsson/awesome-semiconductor-startups) ⭐ 802 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-27
   * Semiconductor startups
 * [joamateb](https://github.com/joamatab/awesome_photonics) ⭐ 651 | 🐛 16 | 🌐 Makefile | 📅 2026-01-05
   * Photonics
-* [computer-engineering-resources](https://github.com/rajesh-s/computer-engineering-resources) ⭐ 645 | 🐛 1 | 📅 2026-11-03
+* [computer-engineering-resources](https://github.com/rajesh-s/computer-engineering-resources) ⭐ 646 | 🐛 1 | 📅 2026-11-03
   * A curated list of Computer Engineering/Architecture resources
 * [ben-marshall](https://github.com/ben-marshall/awesome-open-hardware-verification) ⭐ 641 | 🐛 7 | 📅 2026-01-03
   * Hardware verification
@@ -1153,4 +1153,4 @@ A curated list of awesome open source hardware tools, generators, and reusable d
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
